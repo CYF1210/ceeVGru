@@ -1,0 +1,35 @@
+      Cluster
+imf0        1
+imf1        1
+imf2        1
+imf3        2
+imf4        0
+imf5        0
+imf6        0
+2025-05-13 22:16:57.200027: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+4/4 [==============================] - 0s 7ms/step
+======Co-IMF0 Predicting Finished======
+          r2     rmse       mae          mape
+0  0.944707  0.03443  0.024034  7.257309e+11
+Running time: 45.870s
+4/4 [==============================] - 0s 3ms/step
+======Co-IMF1 Predicting Finished======
+          r2      rmse       mae          mape
+0  0.977244  0.035179  0.027148  2.324875e+12
+Running time: 55.378s
+4/4 [==============================] - 0s 4ms/step
+======Co-IMF2 Predicting Finished======
+          r2      rmse       mae          mape
+0  0.994902  0.020344  0.017727  1.607753e+12
+Running time: 44.279s
+======SSE_Index Predicting Finished======
+          r2       rmse        mae      mape
+0  0.963396  49.709617  34.130021  0.010768
+Total Running time: 150.055s
+4/4 [==============================] - 1s 6ms/step
+======SSE_Index Predicting Finished======
+          r2      rmse       mae      mape
+0  0.969675  0.044657  0.030396  0.376934
+Running time: 51.612s
+Total Running time: 201.471s
